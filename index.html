@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chromatic Chaos™ - The Future of Makeup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .shimmer {
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full shimmer"></div>
+                <span class="font-bold text-xl gradient-text">Chromatic Chaos™</span>
+            </div>
+            <div class="hidden md:flex gap-8">
+                <a href="#features" class="text-slate-600 hover:text-slate-900 transition">Features</a>
+                <a href="#products" class="text-slate-600 hover:text-slate-900 transition">Products</a>
+                <a href="#pricing" class="text-slate-600 hover:text-slate-900 transition">Pricing</a>
+            </div>
+            <button class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-2 rounded-lg hover:shadow-lg transition">
+                Join Chaos
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="mb-6 floating">
+                <span class="inline-block px-4 py-2 bg-purple-100 text-purple-700 rounded-full text-sm font-semibold">
+                    🎨 The Makeup Revolution Nobody Asked For
+                </span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 gradient-text">
+                Your Face Deserves Better
+            </h1>
+            <p class="text-xl text-slate-600 mb-8 max-w-2xl mx-auto">
+                Chromatic Chaos™ brings scientifically questionable makeup to the masses. Our lab-tested (by our intern, Barry) formulas are designed to make you look like a confused peacock in the best way possible.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-3 rounded-lg font-semibold hover:shadow-lg transition hover-lift">
+                    Start Your Chaos Journey
+                </button>
+                <button class="border-2 border-slate-300 px-8 py-3 rounded-lg font-semibold hover:border-slate-900 transition">
+                    Watch Demo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Why Choose Chaos?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 border border-slate-200 rounded-xl hover-lift bg-gradient-to-br from-slate-50 to-white">
+                    <div class="text-4xl mb-4">🌈</div>
+                    <h3 class="text-xl font-bold mb-3">Quantum Color Theory</h3>
+                    <p class="text-slate-600">
+                        Our colors exist in a superposition of states. Your makeup is both natural AND dramatic until you look in the mirror.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 border border-slate-200 rounded-xl hover-lift bg-gradient-to-br from-slate-50 to-white">
+                    <div class="text-4xl mb-4">✨</div>
+                    <h3 class="text-xl font-bold mb-3">Sentient Pigments</h3>
+                    <p class="text-slate-600">
+                        Our makeup thinks for itself. It adapts to your mood, the weather, and your life choices in real-time.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 border border-slate-200 rounded-xl hover-lift bg-gradient-to-br from-slate-50 to-white">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold mb-3">Space-Grade Formula</h3>
+                    <p class="text-slate-600">
+                        Tested at altitudes we cannot legally disclose. Your face will defy gravity (not actually proven).
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-8 border border-slate-200 rounded-xl hover-lift bg-gradient-to-br from-slate-50 to-white">
+                    <div class="text-4xl mb-4">🧪</div>
+                    <h3 class="text-xl font-bold mb-3">Cryptic Ingredients</h3>
+                    <p class="text-slate-600">
+                        We won't tell you what's in it. But trust us, it's definitely better than you think.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="p-8 border border-slate-200 rounded-xl hover-lift bg-gradient-to-br from-slate-50 to-white">
+                    <div class="text-4xl mb-4">👁️</div>
+                    <h3 class="text-xl font-bold mb-3">Confuses Your Enemies</h3>
+                    <p class="text-slate-600">
+                        Studies show competitors won't know what hit them (we made that up).
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="p-8 border border-slate-200 rounded-xl hover-lift bg-gradient-to-br from-slate-50 to-white">
+                    <div class="text-4xl mb-4">💀</div>
+                    <h3 class="text-xl font-bold mb-3">Vegan & Ethical*</h3>
+                    <p class="text-slate-600">
+                        *Terms and conditions apply. Ask Barry what that means.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Our Flagship Products</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Product 1 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden hover-lift bg-white">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-400 flex items-center justify-center text-6xl">
+                        💅
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Existential Eye Shadow</h3>
+                        <p class="text-slate-600 mb-4">Ask yourself: What is beauty? Our product won't answer, but it will confuse you beautifully.</p>
+                        <p class="text-2xl font-bold gradient-text">$49.99</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden hover-lift bg-white">
+                    <div class="h-48 bg-gradient-to-br from-cyan-400 to-blue-400 flex items-center justify-center text-6xl">
+                        💄
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Paradox Liquid Lipstick</h3>
+                        <p class="text-slate-600 mb-4">It's wet. It's dry. It's both. It's neither. Physics major Barry is still confused.</p>
+                        <p class="text-2xl font-bold gradient-text">$39.99</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden hover-lift bg-white">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-emerald-400 flex items-center justify-center text-6xl">
+                        ✨
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Glitter Inception</h3>
+                        <p class="text-slate-600 mb-4">Glitter inside glitter inside glitter. Requires professional extraction after 6 months.</p>
+                        <p class="text-2xl font-bold gradient-text">$59.99</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden hover-lift bg-white">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-red-400 flex items-center justify-center text-6xl">
+                        🌟
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Foundation of Lies</h3>
+                        <p class="text-slate-600 mb-4">Covers up everything. Probably your insecurities, definitely your pores.</p>
+                        <p class="text-2xl font-bold gradient-text">$44.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">What Satisfied Customers Say</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 border border-slate-200 rounded-xl">
+                    <div class="flex gap-1 mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-slate-600 mb-4">"My face has never been more confused. 10/10 would recommend."</p>
+                    <p class="font-semibold">- Sandra, confused but happy</p>
+                </div>
+                <div class="p-8 border border-slate-200 rounded-xl">
+                    <div class="flex gap-1 mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-slate-600 mb-4">"I asked what the ingredients were and they hung up on me. Love the mystery!"</p>
+                    <p class="font-semibold">- James, mysteriously satisfied</p>
+                </div>
+                <div class="p-8 border border-slate-200 rounded-xl">
+                    <div class="flex gap-1 mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-slate-600 mb-4">"Barry from the lab wore it and he looked different. Still can't find him."</p>
+                    <p class="font-semibold">- Unknown admirer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Subscription Chaos</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Starter -->
+                <div class="p-8 border border-slate-200 rounded-xl bg-white hover-lift">
+                    <h3 class="text-2xl font-bold mb-2">Chaotic</h3>
+                    <p class="text-slate-600 mb-6">For the curious chaos bringer</p>
+                    <p class="text-3xl font-bold mb-8">$29<span class="text-lg text-slate-600">/mo</span></p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>1 mystery product monthly</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Access to our Discord</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Confused customer support</span>
+                        </li>
+                    </ul>
+                    <button class="w-full border border-slate-300 py-2 rounded-lg font-semibold hover:border-slate-900 transition">
+                        Start Now
+                    </button>
+                </div>
+
+                <!-- Professional -->
+                <div class="p-8 border-2 border-purple-600 rounded-xl bg-gradient-to-br from-purple-50 to-white hover-lift relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-purple-600 to-pink-600 text-white px-4 py-1 rounded-full text-sm font-bold">
+                        MOST CHAOTIC
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Anarchist</h3>
+                    <p class="text-slate-600 mb-6">For the true chaos enthusiast</p>
+                    <p class="text-3xl font-bold mb-8 gradient-text">$79<span class="text-lg text-slate-600">/mo</span></p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>5 mystery products monthly</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Early access to new chaos</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Direct chat with Barry</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Custom confusion blends</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-2 rounded-lg font-semibold hover:shadow-lg transition">
+                        Embrace Chaos
+                    </button>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="p-8 border border-slate-200 rounded-xl bg-white hover-lift">
+                    <h3 class="text-2xl font-bold mb-2">Mayhem</h3>
+                    <p class="text-slate-600 mb-6">For those who need chaos</p>
+                    <p class="text-3xl font-bold mb-8">$199<span class="text-lg text-slate-600">/mo</span></p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Unlimited mystery boxes</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Dedicated chaos manager</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Barry visits your home</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-600">✓</span>
+                            <span>Custom lab access</span>
+                        </li>
+                    </ul>
+                    <button class="w-full border border-slate-300 py-2 rounded-lg font-semibold hover:border-slate-900 transition">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 bg-gradient-to-r from-purple-600 to-pink-600">
+        <div class="max-w-4xl mx-auto text-center text-white">
+            <h2 class="text-4xl font-bold mb-6">Ready for Beautiful Chaos?</h2>
+            <p class="text-lg mb-8 opacity-90">
+                Join thousands of confused but satisfied customers. Side effects may include questioning reality and Barry's entire existence.
+            </p>
+            <button class="bg-white text-purple-600 px-8 py-3 rounded-lg font-bold hover:shadow-lg transition hover-lift">
+                Start Your Journey Today
+            </button>
+            <p class="text-sm mt-6 opacity-75">*Results not guaranteed. Barry makes no promises.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-12 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="font-bold mb-4">Product</h4>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li><a href="#" class="hover:text-slate-900">Features</a></li>
+                        <li><a href="#" class="hover:text-slate-900">Pricing</a></li>
+                        <li><a href="#" class="hover:text-slate-900">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li><a href="#" class="hover:text-slate-900">About Us</a></li>
+                        <li><a href="#" class="hover:text-slate-900">Blog</a></li>
+                        <li><a href="#" class="hover:text-slate-900">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li><a href="#" class="hover:text-slate-900">Privacy</a></li>
+                        <li><a href="#" class="hover:text-slate-900">Terms</a></li>
+                        <li><a href="#" class="hover:text-slate-900">Liability Waiver</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Follow Us</h4>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li><a href="#" class="hover:text-slate-900">Twitter</a></li>
+                        <li><a href="#" class="hover:text-slate-900">Instagram</a></li>
+                        <li><a href="#" class="hover:text-slate-900">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-200 pt-8 text-center text-slate-600 text-sm">
+                <p>© 2024 Chromatic Chaos™. All rights reserved. Barry accepts no responsibility.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Add some interactivity to buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                // Add a fun message
+                const messages = [
+                    "Barry is processing your request...",
+                    "Chaos initializing... 🌈",
+                    "Your face is ready for confusion...",
+                    "Pigments are getting sentient...",
+                    "We'll pretend this worked!"
+                ];
+                const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+                alert(randomMessage);
+            });
+        });
+    </script>
+</body>
+</html>
